@@ -1,12 +1,12 @@
 I.  [[Theory|Theory]]
 
-    [[Theory|Theory]]
+    History
     Cultural Studies
     Critical College Studies
     Critical Librarianship
     The Meaning Academic Special Collectons
 
-II. History
+II. [[History|History]]
 
     The Liberal Arts
     Building the American College

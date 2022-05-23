@@ -1,4 +1,4 @@
----1. History---
+## 1. History
 2. Cultural Studies
 3. Critical College Studies
 4. Critical Librarianship

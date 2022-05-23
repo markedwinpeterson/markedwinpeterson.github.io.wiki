@@ -1,6 +1,6 @@
 I.  [[Theory|Theory]]
 
-    [[History|Theory]]
+    [[Theory#History|History]]
     Cultural Studies
     Critical College Studies
     Critical Librarianship

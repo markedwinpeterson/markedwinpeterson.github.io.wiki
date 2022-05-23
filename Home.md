@@ -14,7 +14,7 @@ II. [[History|History]]
     Making Collections Special
     Special Collections Go to College
 
-III. Cultural Studies
+III. [[Cultural Studies|Cultural Studies]]
 
     The Politics of Culture
     Academic Discourse
@@ -22,7 +22,7 @@ III. Cultural Studies
     Today’s Political Economy
     Understanding the Digital
 
-IV. Critical College Studies
+IV. [[Critical College Studies|Critical College Studies]]
 
     Students
     Employees
@@ -30,7 +30,7 @@ IV. Critical College Studies
     Alumni
     Society
 
-V. Critical Librarianship
+V. [[Critical Librarianship|Critical Librarianship]]
 
     Collections
     Catalogs
@@ -38,7 +38,7 @@ V. Critical Librarianship
     Donors
     The Archive
 
-VI. The Meaning of Academic Special Collections
+VI. [[The Meaning of Academic Special Collections|The Meaning of Academic Special Collections]]
 
     Preserving Heritage
     Teaching the Liberal Arts
